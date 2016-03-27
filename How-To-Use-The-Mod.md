@@ -1,3 +1,8 @@
+This page is for people who need a step by step procedure for using the mod.
+See Quick guide if you are familiar with JSONs and resource packs.  
+
+***
+
 Using the mod is as simple as 3.14 :+1: 
 
 # Basic Setup
