@@ -35,7 +35,7 @@ Although not required (the mod does not look at file names), it is recommended t
 
 This mod does not change any display features in minecraft. Therefore, you must follow MC's default design (a 64x64 image). It is important that you make a Banner and a Shield version of your image. If one of them is not present, the client will fail to load the design. 
 
-The file name should match what is in the json, so if your name in the .json is "fishy_potatoes" then the .png file in the banner folder should be named "fishy_potatoes.png" and the .png file in the shield folder should be named "fishy_potatoes_shield.png"
+The file name should match what is in the json, so if your name in the .json is "fishy_potatoes" then the .png file in the banner folder should be named "fishy_potatoes.png" and the .png file in the shield folder should be named "fishy_potatoes.png"
 
 The images are only required on the client side. The server config can contain the images, however they will do nothing.**BOTH THE SEVER AND CLIENT REQUIRED THE .JSON FILES!**  
 
