@@ -27,4 +27,4 @@ The IDs should all be unique, and are registered with "bl_" before them. IDs sho
 
 Localized is the English name given to the design. If the banner was of a ball, localized should be "Ball". Localized is used in the tooltip to describe the design
 
-Name is the PNG file without the suffix .png or _shield.png . If this is not properly set, the textures will fail to load.
+Name is the PNG file without the suffix .png . If this is not properly set, the textures will fail to load.
